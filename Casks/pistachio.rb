@@ -1,6 +1,6 @@
 cask "pistachio" do
-  version "0.7.0"
-  sha256 "143248c75fdeba42ed200bb82a2ff29a7503f16b3d9ad089f7af7171dd150659"
+  version "0.7.1"
+  sha256 "e04ec03b47cca5d56e3cbc61a8c640d1c4e6c528fb0c7ff5b723ee4b0e7d04fd"
 
   url "https://github.com/seba2390/pistachio/releases/download/v#{version}/Pistachio-v#{version}-macos-arm64.zip"
   name "Pistachio"
