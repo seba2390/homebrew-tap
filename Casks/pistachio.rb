@@ -1,8 +1,11 @@
 cask "pistachio" do
-  version "0.7.7"
-  sha256 "eb5167f07f89e77ed90c9412f6598f061f662e05eb5f6ea81c18b6784809ea66"
+  arch arm: "arm64", intel: "x86_64"
 
-  url "https://github.com/seba2390/pistachio/releases/download/v#{version}/Pistachio-v#{version}-macos-arm64.zip"
+  version "0.7.8"
+  sha256 arm:   "148f609daefd25ec58e2e2dd7ead426e8a55d1e3247b1bdcd42df8c52aa7a4c4",
+         intel: "a19ceccb1d9dfbeeceb54459232eb173f985b0a3048533cfa670b7610229d809"
+
+  url "https://github.com/seba2390/pistachio/releases/download/v#{version}/Pistachio-v#{version}-macos-#{arch}.zip"
   name "Pistachio"
   desc "Native desktop app for the pi coding agent"
   homepage "https://github.com/seba2390/pistachio"
@@ -12,7 +15,6 @@ cask "pistachio" do
     strategy :github_latest
   end
 
-  depends_on arch: :arm64
   depends_on macos: ">= :big_sur"
 
   app "Pistachio.app"
