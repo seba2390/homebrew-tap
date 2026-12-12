@@ -1,6 +1,6 @@
 cask "macfreeup" do
-  version "0.1.0"
-  sha256 "3ffc2c6ae7f4e1310096867688d474f532f00344a33c64ad5ce2dc6c93b744c1"
+  version "0.2.0"
+  sha256 "213f87188dd67fcf7109d6f579a78b892a2bbf1e7f39575bbdf2536d1c498034"
 
   url "https://github.com/seba2390/MacFreeUp/releases/download/v#{version}/MacFreeUp-v#{version}-macos-universal.zip"
   name "MacFreeUp"
