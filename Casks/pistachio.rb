@@ -1,9 +1,9 @@
 cask "pistachio" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.8.2"
-  sha256 arm:   "c571ee692f2d6876a532f6ed690b9fba937f5acca5330f1a413f764e3b442c6f",
-         intel: "d74674d940b1536f96c62c558bf03814bac7c5804bedcbd06eccefec07b74a1c"
+  version "0.8.3"
+  sha256 arm:   "aa1db43febfaf9a126a0733a250e75c0da05e289ce08f602a93a05d524a44865",
+         intel: "2365a2ef616646b85f7e689068fa2012b4909a2ae44e04a16164c06a3d43499e"
 
   url "https://github.com/seba2390/pistachio/releases/download/v#{version}/Pistachio-v#{version}-macos-#{arch}.zip"
   name "Pistachio"
@@ -30,7 +30,7 @@ cask "pistachio" do
   ]
 
   caveats <<~EOS
-    Pistachio needs pi (https://pi.dev):
-      npm i -g @earendil-works/pi-coding-agent
+    Pistachio runs pi (https://pi.dev). If you don't have it, Pistachio offers to
+    install it when it opens.
   EOS
 end
