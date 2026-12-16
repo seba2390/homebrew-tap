@@ -13,7 +13,7 @@ cask "leadsheet" do
   end
 
   depends_on macos: :big_sur
-  depends_on formula: ["python@3.11", "ffmpeg", "lilypond", "git"]
+  depends_on formula: ["python@3.11", "ffmpeg", "lilypond"]
 
   app "Leadsheet.app"
 
