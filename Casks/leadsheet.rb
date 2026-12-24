@@ -1,6 +1,6 @@
 cask "leadsheet" do
-  version "0.1.3"
-  sha256 "14e9a6f7a778585cb0f6aef4f2b89c3fd79ba62540cff6bc8a5eeb2993440390"
+  version "0.1.4"
+  sha256 "5022985a3c35315d793b24a7f9004255b45b391d7f71f3309b118bbbc445c4db"
 
   url "https://github.com/seba2390/guitar-leadsheet/releases/download/v#{version}/Leadsheet-v#{version}-macos-universal.zip"
   name "Leadsheet"
