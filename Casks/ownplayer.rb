@@ -1,6 +1,6 @@
 cask "ownplayer" do
-  version "0.1.0"
-  sha256 "bed464b0a895a04435e82091ad1e5944af78dab44b90d01867588c0877903f32"
+  version "0.2.0"
+  sha256 "6889f2d032fd310c7b91664b4c3cdaf9bfa6700aeda0d07acf53d1c27d10b3bb"
 
   url "https://github.com/seba2390/OwnPlayer/releases/download/v#{version}/OwnPlayer-#{version}-macos-arm64.zip"
   name "OwnPlayer"
@@ -12,9 +12,9 @@ cask "ownplayer" do
     strategy :github_latest
   end
 
-  depends_on macos: :sequoia
   depends_on arch: :arm64
   depends_on formula: "ffmpeg"
+  depends_on macos: :sequoia
 
   app "OwnPlayer.app"
 
