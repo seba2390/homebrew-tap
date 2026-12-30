@@ -1,6 +1,6 @@
 cask "ownplayer" do
-  version "0.9.0"
-  sha256 "c79c3a3bffb06a0576fc07a04220b68e5ecd840128379a2ee7d69b57aeda07e8"
+  version "0.10.0"
+  sha256 "2f3b29565c1a861be34d524eec0cd09bc58f6e80c245072f4a3eec931d6365b9"
 
   url "https://github.com/seba2390/OwnPlayer/releases/download/v#{version}/OwnPlayer-#{version}-macos-arm64.zip"
   name "OwnPlayer"
