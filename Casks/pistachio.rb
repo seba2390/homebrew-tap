@@ -1,9 +1,9 @@
 cask "pistachio" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.8.10"
-  sha256 arm:   "abf6b958d16c27c3195051ddc55437b31daafc2b85d8250a697ff7f0107b768f",
-         intel: "cd740a6bd7677084af484bece54982ecee0b70e5b12a816f701c844a0cb1001a"
+  version "0.9.0"
+  sha256 arm:   "eb3442bb0c3c1321060eadfca76fef921468e62a71e75cd44b7fc1f743c3d683",
+         intel: "ab6cc1db2f28ad0e501c822279db93c2c31d375d98a211e815f3a390e87631b6"
 
   url "https://github.com/seba2390/pistachio/releases/download/v#{version}/Pistachio-v#{version}-macos-#{arch}.zip"
   name "Pistachio"
